@@ -1,0 +1,17 @@
+# ignore sqllite db
+
+wishlist.db
+
+# ignore config or secret files
+
+.env
+
+# ignore python cache
+
+__pycache__/
+*.pyc
+
+# ignore os or ide files
+
+.DS_Store
+.vscode/
